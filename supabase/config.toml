@@ -1,0 +1,5 @@
+[functions.daily-enqueue]
+verify_jwt = false
+
+[functions.message-worker]
+verify_jwt = false
